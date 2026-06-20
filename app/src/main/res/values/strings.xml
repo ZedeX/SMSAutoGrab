@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMSAutoGrab</string>
+    <string name="settings_title">设置</string>
+    <string name="permission_guide_title">权限引导</string>
+    <string name="accessibility_service_label">验证码自动填充</string>
+
+    <!-- Main -->
+    <string name="service_status_on">监控已开启</string>
+    <string name="service_status_off">监控已关闭</string>
+    <string name="toggle_service">开启验证码监控</string>
+    <string name="code_history">验证码历史</string>
+    <string name="no_history">暂无验证码记录</string>
+    <string name="copied_to_clipboard">验证码已复制到剪贴板</string>
+    <string name="code_copied">%1$s 已复制</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">验证码监控</string>
+    <string name="notification_channel_desc">保持验证码监控服务运行</string>
+    <string name="notification_title">验证码监控运行中</string>
+    <string name="notification_text">正在监控短信验证码</string>
+    <string name="code_notification_title">验证码</string>
+    <string name="code_notification_text">来自 %1$s 的验证码: %2$s</string>
+    <string name="code_notification_copy">复制验证码</string>
+
+    <!-- Settings -->
+    <string name="pref_clipboard_duration">剪贴板保留时间</string>
+    <string name="pref_clipboard_duration_summary">验证码在剪贴板中保留的时长</string>
+    <string name="pref_show_toast">显示复制提示</string>
+    <string name="pref_show_toast_summary">复制验证码后弹出Toast提示</string>
+    <string name="pref_show_notification">显示验证码通知</string>
+    <string name="pref_show_notification_summary">收到验证码后在通知栏显示</string>
+    <string name="pref_auto_fill">自动填充</string>
+    <string name="pref_auto_fill_summary">自动将验证码填入当前输入框（需开启无障碍服务）</string>
+    <string name="pref_permission_guide">权限设置</string>
+    <string name="pref_permission_guide_summary">检查并引导授权</string>
+    <string name="pref_compatibility">兼容性设置</string>
+    <string name="pref_compatibility_summary">针对本机品牌优化后台保活</string>
+    <string name="pref_about">关于</string>
+
+    <!-- Permission Guide -->
+    <string name="perm_sms">短信权限</string>
+    <string name="perm_sms_desc">用于接收和读取短信验证码</string>
+    <string name="perm_notification">通知权限</string>
+    <string name="perm_notification_desc">用于显示验证码通知和保持后台运行</string>
+    <string name="perm_battery">电池优化</string>
+    <string name="perm_battery_desc">关闭电池优化以保持后台运行</string>
+    <string name="perm_autostart">自启动权限</string>
+    <string name="perm_autostart_desc">允许开机自启动，确保服务持续运行</string>
+    <string name="perm_accessibility">无障碍服务</string>
+    <string name="perm_accessibility_desc">用于自动填充验证码到输入框</string>
+    <string name="perm_granted">已授权</string>
+    <string name="perm_not_granted">未授权</string>
+    <string name="perm_go_settings">去设置</string>
+
+    <!-- Compatibility -->
+    <string name="compat_xiaomi_autostart">小米自启动</string>
+    <string name="compat_xiaomi_autostart_desc">在小米安全中心开启自启动</string>
+    <string name="compat_xiaomi_battery">小米电池优化</string>
+    <string name="compat_xiaomi_battery_desc">在电池优化中设为无限制</string>
+    <string name="compat_xiaomi_lock">小米后台锁定</string>
+    <string name="compat_xiaomi_lock_desc">在最近任务中下拉锁定本应用</string>
+
+    <!-- Shizuku / Magisk -->
+    <string name="pref_shizuku">Shizuku 支持</string>
+    <string name="pref_shizuku_summary">检测Shizuku服务状态</string>
+    <string name="shizuku_available">Shizuku 可用</string>
+    <string name="shizuku_unavailable">Shizuku 不可用</string>
+    <string name="pref_magisk">Magisk 支持</string>
+    <string name="pref_magisk_summary">检测Magisk安装状态</string>
+    <string name="magisk_available">Magisk 已安装</string>
+    <string name="magisk_unavailable">Magisk 未安装</string>
+
+    <!-- Root detection card -->
+    <string name="root_detection_title">增强功能检测</string>
+    <string name="root_detection_shizuku_label">Shizuku: </string>
+    <string name="root_detection_magisk_label">Magisk: </string>
+
+    <!-- History item -->
+    <string name="history_sender">发送方: %1$s</string>
+    <string name="history_code">验证码: %1$s</string>
+    <string name="history_time">时间: %1$s</string>
+    <string name="history_copy">复制</string>
+    <string name="history_delete">删除</string>
+    <string name="history_clear_all">清空历史</string>
+
+    <!-- Clipboard duration entries -->
+    <string-array name="clipboard_duration_entries">
+        <item>30秒</item>
+        <item>60秒</item>
+        <item>90秒</item>
+        <item>120秒</item>
+        <item>300秒</item>
+    </string-array>
+    <string-array name="clipboard_duration_values">
+        <item>30</item>
+        <item>60</item>
+        <item>90</item>
+        <item>120</item>
+        <item>300</item>
+    </string-array>
+</resources>
